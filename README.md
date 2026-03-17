@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Hassan Mahrous
 
  🎓 About Me
-I am an Information Systems Graduate** passionate about coding and building digital solutions. I am constantly learning and evolving my technical skills to create better web experiences and efficient scripts.
+I am an Information Systems Graduate passionate about coding and building digital solutions. I am constantly learning and evolving my technical skills to create better web experiences and efficient scripts.
 
  🛠 My Skills
 <p align="left">
