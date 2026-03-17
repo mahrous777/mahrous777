@@ -12,8 +12,7 @@ I am an Information Systems Graduate** passionate about coding and building digi
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
 </p>
 
-- 🚀 Currently improving my skills in Web Development and Python Programming**.
-- ✍️ Looking for opportunities in Entry-level Tech Roles and Data Coordination**.
+- 🚀 Currently improving my skills in Web Development and Python Programming.
 
 📬 Let's Connect
-- [Add your Facebook or LinkedIn link here]
+- [https://www.linkedin.com/in/hassan-mahrous-b12b551b2/]
